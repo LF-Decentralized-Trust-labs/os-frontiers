@@ -110,7 +110,7 @@ Checked against **upstream `main` @ `9a82a9c`** (8 Oct 2026 07:42 PT) and **PR #
 
 ## Batch 1 QA (ranks 1-25), 2026-10-09
 
-**Checked:** 9 Oct 2026, 05:25–05:40 PT. **Inputs:** `top100-audit.md` (mtime 05:32 PT), `top100-method.md` (05:32), `pg-followups.md` (05:28), rubric v1.0, `top100-qa-ranking-crosscheck.md` + `tools/qa_rank.py`, `top10-chains-orf-alignment.md` (LOCKED), `posm-cycle-chain-map.md`, `release1-section-3.3-chains.md`, `chains/data/`. **Definitions:** checked against repo PDFs (`whitepapers/dospo-whitepaper-v1.0.pdf` p.13, `open-maintenance-framework-omf-v1.0.pdf` p.5/p.15, `orf-v1.0.pdf` pp.2, 8, 18, §8 pp.23–25). **Errata:** `sources/ORF_ERRATA.md` is byte-identical to PR #105 head `065e843` (`whitepapers/ORF_ERRATA.md`, SHA-256 `bb0b53cf…b904`, fetched 05:33 PT). the working check's files were not edited.
+**Checked:** 9 Oct 2026, 05:25–05:40 PT. **Inputs:** `top100-audit.md` (mtime 05:32 PT), `top100-method.md` (05:32), `pg-followups.md` (05:28), rubric v1.0, `top100-qa-ranking-crosscheck.md` + `tools/qa_rank.py`, `top10-chains-orf-alignment.md` (LOCKED), `posm-cycle-chain-map.md`, `release1-section-3.3-chains.md`, `chains/data/`. **Definitions:** checked against repo PDFs (`whitepapers/dospo-whitepaper-v1.1.pdf` p.13, `open-maintenance-framework-omf-v1.1.pdf` p.5/p.15, `orf-v1.1.pdf` pp.2, 8, 18, §8 pp.23–25). **Errata:** `sources/ORF_ERRATA.md` is byte-identical to PR #105 head `065e843` (`whitepapers/ORF_ERRATA.md`, SHA-256 `bb0b53cf…b904`, fetched 05:33 PT). the working check's files were not edited.
 
 ### Verdict: **SHIP WITH FIXES.** Blockers B-1 and B-2 must be applied before batch 1 ships.
 

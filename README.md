@@ -1,4 +1,6 @@
-# Open Source Frontiers (OSF) Lab
+# Open Source Frontiers Lab
+
+A research and development lab focused on advancing coordination, governance, and sustainability models for open source systems at the frontier of decentralized ecosystems.
 
 > **Linux Foundation Decentralized Trust · Stage 0 Research Candidate**  
 > *Release Candidate Edition: `v0.8.0-rc.1` · Open Source Governance & Replenishment System*  
@@ -74,9 +76,9 @@ Each framework can still be used alone. Next file for each door:
 ### Master Architectural Whitepapers Series ([`whitepapers/`](./whitepapers))
 
 - **[`whitepapers/README.md`](./whitepapers/README.md)**: Master Whitepaper Series Index, series position, and which text controls.
-- **dOSPO Whitepaper**: Canonical PDF [`whitepapers/dospo-whitepaper-v1.0.pdf`](./whitepapers/dospo-whitepaper-v1.0.pdf) (March 3, 2026). Pointer: [`whitepapers/DOSPO_WHITEPAPER.md`](./whitepapers/DOSPO_WHITEPAPER.md).
-- **OMF Whitepaper**: Canonical PDF [`whitepapers/open-maintenance-framework-omf-v1.0.pdf`](./whitepapers/open-maintenance-framework-omf-v1.0.pdf) (March 7, 2026). Pointer: [`whitepapers/OMF_WHITEPAPER.md`](./whitepapers/OMF_WHITEPAPER.md). Citation layer: [`whitepapers/OMF_ERRATA.md`](./whitepapers/OMF_ERRATA.md).
-- **ORF Whitepaper**: Canonical text is the v1.1 manuscript [`whitepapers/orf-whitepaper-v1.1-errata-applied.md`](./whitepapers/orf-whitepaper-v1.1-errata-applied.md); the v1.1 PDF is built from it in CI. Previous edition: [`whitepapers/orf-v1.0.pdf`](./whitepapers/orf-v1.0.pdf). Stage 0. No gate is marked passed.
+- **dOSPO Whitepaper**: Canonical PDF [`whitepapers/dospo-whitepaper-v1.1.pdf`](./whitepapers/dospo-whitepaper-v1.1.pdf) (v1.1, December 4, 2026). Pointer: [`whitepapers/DOSPO_WHITEPAPER.md`](./whitepapers/DOSPO_WHITEPAPER.md).
+- **OMF Whitepaper**: Canonical PDF [`whitepapers/open-maintenance-framework-omf-v1.1.pdf`](./whitepapers/open-maintenance-framework-omf-v1.1.pdf) (v1.1, December 4, 2026). Pointer: [`whitepapers/OMF_WHITEPAPER.md`](./whitepapers/OMF_WHITEPAPER.md). Citation layer: [`whitepapers/OMF_ERRATA.md`](./whitepapers/OMF_ERRATA.md).
+- **ORF Whitepaper**: Current PDF [`whitepapers/orf-v1.1.pdf`](./whitepapers/orf-v1.1.pdf) (v1.1, December 4, 2026). Errata-applied markdown manuscript: [`whitepapers/orf-whitepaper-v1.1-errata-applied.md`](./whitepapers/orf-whitepaper-v1.1-errata-applied.md). The v1.0 PDF is in git history. Which text controls: [`whitepapers/README.md`](./whitepapers/README.md#which-text-controls). Stage 0. No gate is marked passed.
 
 ### Core Architectural Specifications
 
@@ -138,6 +140,17 @@ python3 evaluator/cli/quaid_adapter.py intersectmbo/cardano-node
 The `PASSED` line from that sample is a hypothetical. It does not pass a gate.
 
 Local scorer preview, opened from its own folder: [`evaluator/preview/index.html`](./evaluator/preview/index.html), with [`evaluator/preview/app.js`](./evaluator/preview/app.js) and [`evaluator/preview/style.css`](./evaluator/preview/style.css). The published version is on the [live site](https://lf-decentralized-trust-labs.github.io/os-frontiers/#evaluator).
+
+---
+
+## LFDT Labs listing
+
+As listed on the [LFDT Labs page for Open Source Frontiers Lab](https://lf-decentralized-trust-labs.github.io/labs/approved/open-source-frontiers.html):
+
+- **Initial committers:** [ThatGuyLLC](https://github.com/ThatGuyLLC), @hartm, @dmueller2001
+- **Sponsors:** @arsulegai, @dmueller2001
+
+Repository maintainers are listed separately in [`MAINTAINERS.md`](./MAINTAINERS.md).
 
 ---
 

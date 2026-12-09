@@ -7,7 +7,7 @@
 > **Date:** 18 August 2026 (v1.0) · **Errata incorporated:** 1 October 2026 PT; Protocol Guild and Cardano POSM errata 9 October 2026 PT  
 > **Organization:** Open Source Frontiers Lab, LF Decentralized Trust  
 > **Series:** Third installment alongside dOSPO (who decides) and OMF (how resources go out). Each framework usable independently.  
-> **Controlling citation rule:** Where this manuscript differs from `orf-v1.0.pdf`, **this text controls**. Source errata: `whitepapers/ORF_ERRATA.md` / `sources/ORF_ERRATA.md`.  
+> **Controlling citation rule:** Where this manuscript differs from `orf-v1.1.pdf`, **this text controls**. Source errata: `whitepapers/ORF_ERRATA.md` / `sources/ORF_ERRATA.md`.  
 > **Honesty banner:** No Hard Gate is marked passed. Specifications under `orf/` remain Stage 0. Do not invent expert quotes or unaudited cash totals.
 
 ### Contributors (v1.0)
@@ -186,7 +186,7 @@ ORF is portable: any Web3 ecosystem can implement it without dependency on or li
 
 ## 4–20. Framework body (v1.0 substance retained)
 
-> The full normative architecture — Core Thesis, Five Economic Questions, Minimum Viable ORF, five principles, six-stage loop, two-dimensional taxonomy, five revenue families, Neutral Legal Entity, Service Capacity Test, six ratios, eight Hard Gates, correlation classes, P0–P5/D0–D5, Tier 1 feasibility (illustrative), reporting standard, failure modes, research status, adversarial review — is unchanged in substance from `orf-v1.0.pdf` / `sources/orf-whitepaper.txt`. Specs: `orf/INSTRUMENT_CATALOG.md`, `orf/GOVERNANCE_RULES.md`.
+> The full normative architecture — Core Thesis, Five Economic Questions, Minimum Viable ORF, five principles, six-stage loop, two-dimensional taxonomy, five revenue families, Neutral Legal Entity, Service Capacity Test, six ratios, eight Hard Gates, correlation classes, P0–P5/D0–D5, Tier 1 feasibility (illustrative), reporting standard, failure modes, research status, adversarial review — is unchanged in substance from `orf-v1.1.pdf` / `sources/orf-whitepaper.txt`. Specs: `orf/INSTRUMENT_CATALOG.md`, `orf/GOVERNANCE_RULES.md`.
 
 ### Core thesis (restated)
 

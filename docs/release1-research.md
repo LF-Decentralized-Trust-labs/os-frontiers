@@ -5,7 +5,7 @@
 > **Author:** Christian Taylor · Open Source Frontiers Lab synthesis pack  
 > **Affiliation:** Open Source Cowboy Consulting is the lead author's consulting affiliation and a credit only. This draft is an Open Source Frontiers Lab synthesis at LF Decentralized Trust.  
 > **Date:** 2026-09-24 America/Los_Angeles · **Revised:** 2026-10-09 PT (Tidelift needs map folded in as §2; later sections renumbered). Pre-revision copy: `synthesis/archive/release1-research.pre-needs-foldin-2026-10-09.md`  
-> **Status:** **Stage 0** research candidate. No Hard Gate marked passed. Where `ORF_ERRATA.md` differs from `orf-v1.0.pdf`, **errata controls**.  
+> **Status:** **Stage 0** research candidate. No Hard Gate marked passed. Where `ORF_ERRATA.md` differs from `orf-v1.1.pdf`, **errata controls**.  
 > **Evidence pack:** `claims/orf-claims-validated.md` (141; SUPPORTS 99 · PARTIAL 35 · ERRATA 5 · CONFLICTS 2; Researchy delta: 0 flips); `use-cases/web2-web3-prototypes.md`; `use-cases/web2-web3-prototypes-expansion.md` (N1–N12); `use-cases/researchy-validation.md`; `claims/implementation-validation.md`; `synthesis/gaps.md`; `surveys/oss-survey-inventory.md` (S01–S30); `surveys/crisis-to-model-map.md`; `surveys/release1-section-2-survey-crisis-map.md`; `surveys/release1-section-2.7-closing-the-gaps.md`  
 > **Integrity rule:** No fabricated citations, expert quotes, or unaudited cash totals.
 
@@ -596,8 +596,8 @@ For universities, the claim matrix, the errata layer and the Tidelift-ordered ne
 ## Bibliography (primary pointers)
 
 **Specification (controls)**
-- `whitepapers/orf-v1.0.pdf` + controlling `whitepapers/ORF_ERRATA.md` / `sources/ORF_ERRATA.md`  
-- dOSPO & OMF whitepapers (`whitepapers/dospo-whitepaper-v1.0.pdf`, `whitepapers/open-maintenance-framework-omf-v1.0.pdf`; text extracts `sources/dospo-whitepaper.txt`, `sources/omf-whitepaper.txt`). Citations give section and PDF page.  
+- `whitepapers/orf-v1.1.pdf` + controlling `whitepapers/ORF_ERRATA.md` / `sources/ORF_ERRATA.md`  
+- dOSPO & OMF whitepapers (`whitepapers/dospo-whitepaper-v1.1.pdf`, `whitepapers/open-maintenance-framework-omf-v1.1.pdf`; text extracts `sources/dospo-whitepaper.txt`, `sources/omf-whitepaper.txt`). Citations give section and PDF page.  
 - `orf/INSTRUMENT_CATALOG.md`, `orf/GOVERNANCE_RULES.md`, `VALIDATION.md`, `docs/EVIDENCE_REGISTER.md`  
 - Repo companion files (not whitepaper text): `omf/STEWARDSHIP.md`, `omf/DEPENDENCY_AUDIT_TEMPLATE.md`, `omf/QUARTERLY_REPORT_TEMPLATE.md`, `dospo/TRANSPARENCY_REPORT_TEMPLATE.md`
 

@@ -5,10 +5,10 @@
 > **Status:** OSFL research note · **Stage 0** · **no Hard Gate is passed** by ORF or by any ecosystem named here.
 > **Prepared:** 9 Oct 2026 (PT). Executor pass. **Not pushed to GitHub.** The driver-based version is archived at `surveys/archive/crisis-to-model-map.driver-version.md`.
 >
-> **Canon.** The dOSPO v1.0, OMF v1.0 and ORF v1.0 whitepapers, with `whitepapers/ORF_ERRATA.md` controlling over `orf-v1.0.pdf`. Source: repo `LF-Decentralized-Trust-labs/os-frontiers` @ `9a82a9c` (8 Oct 2026 07:42 PT; no newer commit on main at 9 Oct). **This note proposes no change to the model.** Where a need has no written mechanism, it is recorded as a gap; the four Extensions in §2.7 are labelled examples of what could fill those gaps, not spec changes. Programs are named only as **labelled examples** of things that already fit a written mechanism. Gaps are places where those written mechanisms need such programs.
+> **Canon.** The dOSPO v1.0, OMF v1.0 and ORF v1.0 whitepapers, with `whitepapers/ORF_ERRATA.md` controlling over `orf-v1.1.pdf`. Source: repo `LF-Decentralized-Trust-labs/os-frontiers` @ `9a82a9c` (8 Oct 2026 07:42 PT; no newer commit on main at 9 Oct). **This note proposes no change to the model.** Where a need has no written mechanism, it is recorded as a gap; the four Extensions in §2.7 are labelled examples of what could fill those gaps, not spec changes. Programs are named only as **labelled examples** of things that already fit a written mechanism. Gaps are places where those written mechanisms need such programs.
 >
 > **References.**
-> - Section refs use PDF page numbers of `dospo-whitepaper-v1.0.pdf`, `open-maintenance-framework-omf-v1.0.pdf` and `orf-v1.0.pdf`. Repo companion documents (e.g. `omf/PROGRAM_PORTFOLIO.md`) are cited by path and are not the whitepaper.
+> - Section refs use PDF page numbers of `dospo-whitepaper-v1.1.pdf`, `open-maintenance-framework-omf-v1.1.pdf` and `orf-v1.1.pdf`. Repo companion documents (e.g. `omf/PROGRAM_PORTFOLIO.md`) are cited by path and are not the whitepaper.
 > - Evidence IDs (S01–S30, and Tidelift blocks T1–T11) point to `surveys/oss-survey-inventory.md`.
 >
 > **Spine.** The needs follow the order and question structure of the Tidelift reports:

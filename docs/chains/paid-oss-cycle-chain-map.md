@@ -17,9 +17,9 @@
 
 | # | Path | What it is |
 |---|---|---|
-| **Primary (cycle)** | `whitepapers/orf-v1.0.pdf`, p.10, **Figure 2 "From Depletion Cycle to Closed Loop"** | Two columns. Left, *Today, one-way funding*: Treasury/Grants → Maintenance Funding → Open Infrastructure → Economic Value Created → **FLOW TERMINATES**. Right, *ORF closed loop*: Governed Treasury → OMF Maintenance → Open Infrastructure → Economic Value Created → **ORF Replenishment** → (arrow labelled "replenishment returns") back to Governed Treasury. Caption: "The loop closes only when captured value re-enters the governed treasury as net contribution." |
-| Primary (stages) | `whitepapers/orf-v1.0.pdf`, §6 "Closed-Loop Architecture", p.20, **"The Six Stages of the Loop"** table | 1 Value Generation · 2 ORF Collection · 3 Governed Treasury · 4 Routing & Allocation ("These distribute; they never collect") · 5 OMF Deployment · 6 Sustained Infrastructure ("returning the loop to Stage 1") |
-| Companion (governance cadence) | `whitepapers/orf-v1.0.pdf`, p.21, **Figure 4 "The ORF Operating Cycle"** (6-node circle marked "CONTINUOUS") | 01 Cost Floor Baseline → 02 Instrument Validation → 03 Collection & Net Accounting → 04 Treasury Transfer → 05 Ratio & Gate Review → 06 Portfolio Rebalance → back to 01. "Each gate review produces the next portfolio decision." |
+| **Primary (cycle)** | `whitepapers/orf-v1.1.pdf`, p.10, **Figure 2 "From Depletion Cycle to Closed Loop"** | Two columns. Left, *Today, one-way funding*: Treasury/Grants → Maintenance Funding → Open Infrastructure → Economic Value Created → **FLOW TERMINATES**. Right, *ORF closed loop*: Governed Treasury → OMF Maintenance → Open Infrastructure → Economic Value Created → **ORF Replenishment** → (arrow labelled "replenishment returns") back to Governed Treasury. Caption: "The loop closes only when captured value re-enters the governed treasury as net contribution." |
+| Primary (stages) | `whitepapers/orf-v1.1.pdf`, §6 "Closed-Loop Architecture", p.20, **"The Six Stages of the Loop"** table | 1 Value Generation · 2 ORF Collection · 3 Governed Treasury · 4 Routing & Allocation ("These distribute; they never collect") · 5 OMF Deployment · 6 Sustained Infrastructure ("returning the loop to Stage 1") |
+| Companion (governance cadence) | `whitepapers/orf-v1.1.pdf`, p.21, **Figure 4 "The ORF Operating Cycle"** (6-node circle marked "CONTINUOUS") | 01 Cost Floor Baseline → 02 Instrument Validation → 03 Collection & Net Accounting → 04 Treasury Transfer → 05 Ratio & Gate Review → 06 Portfolio Rebalance → back to 01. "Each gate review produces the next portfolio decision." |
 | Text/HTML renderings | `orf/START_HERE.md` §1 (ASCII flow) and `docs/index.html` `<ol class="loop">` ("The closed loop: From value back to infrastructure") | The same six stage names. The HTML source comment says the stage names come from the boxes in `orf/START_HERE.md`. |
 
 **Search log (candidates checked):** `rg -i 'circular|cycle|flywheel|paid open.source|mermaid|graph (TD|LR)|flowchart'` across the repo, excluding PDFs. Also `pdftotext` on all three PDFs (dOSPO, OMF, ORF), with Figures 2 and 4 rendered and inspected. There are **no image files** (png/svg/jpg) in the repo, and **no mermaid blocks**. "Flywheel" appears only in the OMF PDF, referring to the CNCF mentorship flywheel (not a funding cycle). `outreach/` (formerly `pitch/`) has no diagram. The phrase "completing the second half of the loop" was in the executive pitch deck, which is not in this tree.
@@ -44,7 +44,7 @@ Whoever coined "paid open source cycle" may mean the closed loop above, or Carda
 
 ```mermaid
 flowchart LR
-  %% ORF closed loop (orf-v1.0.pdf Fig. 2 right + §6 six stages)
+  %% ORF closed loop (orf-v1.1.pdf Fig. 2 right + §6 six stages)
   S1["S1 Economic Value Generation"] --> S2["S2 ORF Collection<br/>(non-inflationary, net)"]
   S2 --> S3["S3 Governed Treasury"]
   S3 --> S4["S4 Routing & Allocation<br/>(rails: not revenue)"]
