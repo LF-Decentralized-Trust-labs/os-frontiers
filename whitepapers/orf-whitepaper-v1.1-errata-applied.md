@@ -7,7 +7,7 @@
 > **Date:** 18 August 2026 (v1.0) · **Errata incorporated:** 1 October 2026 PT; Protocol Guild and Cardano POSM errata 9 October 2026 PT  
 > **Organization:** Open Source Frontiers Lab, LF Decentralized Trust  
 > **Series:** Third installment alongside dOSPO (who decides) and OMF (how resources go out). Each framework usable independently.  
-> **Controlling citation rule:** Where this manuscript differs from `orf-v1.1.pdf`, **this text controls**. Source errata: `whitepapers/ORF_ERRATA.md` / `sources/ORF_ERRATA.md`.  
+> **Superseded:** This manuscript is superseded by the author's v1.1 PDF, [`orf-v1.1.pdf`](./orf-v1.1.pdf) (Version 1.1, December 4, 2026). Where the two differ, the PDF is the paper. This file is kept as a record of the v1.0-era text with errata applied. Source errata, written against v1.0: `whitepapers/ORF_ERRATA.md` / `sources/ORF_ERRATA.md`.  
 > **Honesty banner:** No Hard Gate is marked passed. Specifications under `orf/` remain Stage 0. Do not invent expert quotes or unaudited cash totals.
 
 ### Contributors (v1.0)
@@ -27,7 +27,7 @@ This paper is the third and final installment in a series and is meant to be rea
 | Normative framework (§4–§20: thesis, MV-ORF, principles, families, gates, ratios, SCT, P/D scales) | Unchanged in substance from v1.0; still **Stage 0** |
 | §2 landscape narratives + Evidence Summary + bibliography | **Rewritten** to incorporate ORF_ERRATA.md; university/foundation tone pass 1 Oct 2026 PT |
 | Claim validation pack (OSFL) | 141 claims scored — see `claims/orf-claims-validated.md` (Researchy live-web: 0 flips) |
-| PDF retypeset | This markdown is the **author paste target** for the next PDF |
+| PDF retypeset | Done by the author: the v1.1 PDF (December 4, 2026) supersedes this markdown |
 
 ---
 

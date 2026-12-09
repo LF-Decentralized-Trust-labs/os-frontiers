@@ -6,6 +6,9 @@
 
 ## Unreleased
 
+### Changed (whitepapers v1.1)
+- **Whitepapers v1.1** (2026-12-09): the author's dOSPO, OMF and ORF v1.1 PDFs (December 4, 2026) replace the v1.0 PDFs in `whitepapers/`. The v1.1 PDFs are canonical. The ORF markdown manuscript is marked superseded. `ORF_ERRATA.md` and `OMF_ERRATA.md` carry a note: written against v1.0; review against v1.1 pending. Pointer files, `whitepapers/README.md`, `README.md` and `docs/index.html` follow the v1.1 PDFs as written.
+
 ### Added
 - **Landscape reference section (`docs/landscape/`)** (2026-10-27): 30 evidence profiles of organizations working on open source sustainability (public funders, corporate commitments, security funds, routing rails, fiscal hosts, endowments and philanthropy, foundations, research and monitoring), an index with a summary matrix, a list of source conflicts found in the pass, and a profile template. Each profile maps to dOSPO, OMF and ORF families A–E, labels routing rails as not replenishment, and cites publisher URLs with check dates; no third-party captures were added. Notes that Sonar now presents Tidelift as "now a Sonar company" (follow-up suggested for the survey inventory and evidence register; not changed here). Stage 0; no Hard Gate passed.
 - **Draft adoption notes, not a release** (2026-10-27): [docs/CALL_FOR_PILOTS.md](docs/CALL_FOR_PILOTS.md), [docs/release-notes/v0.9.0-draft.md](docs/release-notes/v0.9.0-draft.md), [outreach/LAUNCH_POST.md](outreach/LAUNCH_POST.md), and [reviews/README.md](reviews/README.md). No tag. [CITATION.cff](CITATION.cff) stays on `0.8.0-rc.1`. An evidence-free second-ecosystem scaffold is at [evaluator/examples/SECOND_ECOSYSTEM.md](evaluator/examples/SECOND_ECOSYSTEM.md). No hard gate passed.

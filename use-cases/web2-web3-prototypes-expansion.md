@@ -4,7 +4,7 @@
 > **Rule:** Rows below are **not** among the existing 23 in `web2-web3-prototypes-draft.md` / deepened dossiers.  
 > **Schema:** Pillar(s) · Prototype fit · Gaps vs OSFL · Sources (live primary URLs).  
 > **Magnitudes:** UNKNOWN unless a primary page states them; site counters cited as site counters.  
-> **Stage 0:** research candidates — **no Hard Gate passed**. Errata controls Optimism/ENS/Guild/POSM/Polkadot/Octant/Tidelift claims elsewhere — not reasserted here.  
+> **Stage 0:** research candidates — **no Hard Gate passed**. The v1.1 PDFs are canonical; the errata (written against v1.0, review against v1.1 pending) covers Optimism/ENS/Guild/POSM/Polkadot/Octant/Tidelift claims elsewhere — not reasserted here.  
 > **Method:** WebSearch / WebFetch / curl (no Grok CLI).
 
 ---

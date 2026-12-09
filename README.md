@@ -19,7 +19,7 @@ A research and development lab focused on advancing coordination, governance, an
 - **I'm a maintainer:** [`docs/MAINTAINER_AUTONOMY_GUIDE.md`](./docs/MAINTAINER_AUTONOMY_GUIDE.md)
 - **I'm a researcher:** [`START_HERE.md`](./START_HERE.md)
 
-New to the terms? See [`GLOSSARY.md`](./GLOSSARY.md). Which whitepaper text controls is explained in [`whitepapers/README.md`](./whitepapers/README.md).
+New to the terms? See [`GLOSSARY.md`](./GLOSSARY.md). Which whitepaper text is canonical (the v1.1 PDFs) is explained in [`whitepapers/README.md`](./whitepapers/README.md).
 
 No [hard gate](./GLOSSARY.md#hard-gates) is marked passed. The evaluator sample's `PASSED` output is a hypothetical, not a gate. No component is past Stage 0. Current stage per component: [`STATUS.md`](./STATUS.md).
 
@@ -75,10 +75,10 @@ Each framework can still be used alone. Next file for each door:
 
 ### Master Architectural Whitepapers Series ([`whitepapers/`](./whitepapers))
 
-- **[`whitepapers/README.md`](./whitepapers/README.md)**: Master Whitepaper Series Index, series position, and which text controls.
+- **[`whitepapers/README.md`](./whitepapers/README.md)**: Master Whitepaper Series Index, series position, which text controls, and a summary of the v1.1 papers.
 - **dOSPO Whitepaper**: Canonical PDF [`whitepapers/dospo-whitepaper-v1.1.pdf`](./whitepapers/dospo-whitepaper-v1.1.pdf) (v1.1, December 4, 2026). Pointer: [`whitepapers/DOSPO_WHITEPAPER.md`](./whitepapers/DOSPO_WHITEPAPER.md).
 - **OMF Whitepaper**: Canonical PDF [`whitepapers/open-maintenance-framework-omf-v1.1.pdf`](./whitepapers/open-maintenance-framework-omf-v1.1.pdf) (v1.1, December 4, 2026). Pointer: [`whitepapers/OMF_WHITEPAPER.md`](./whitepapers/OMF_WHITEPAPER.md). Citation layer: [`whitepapers/OMF_ERRATA.md`](./whitepapers/OMF_ERRATA.md).
-- **ORF Whitepaper**: Current PDF [`whitepapers/orf-v1.1.pdf`](./whitepapers/orf-v1.1.pdf) (v1.1, December 4, 2026). Errata-applied markdown manuscript: [`whitepapers/orf-whitepaper-v1.1-errata-applied.md`](./whitepapers/orf-whitepaper-v1.1-errata-applied.md). The v1.0 PDF is in git history. Which text controls: [`whitepapers/README.md`](./whitepapers/README.md#which-text-controls). Stage 0. No gate is marked passed.
+- **ORF Whitepaper**: Canonical PDF [`whitepapers/orf-v1.1.pdf`](./whitepapers/orf-v1.1.pdf) (v1.1, December 4, 2026). Pointer: [`whitepapers/ORF_WHITEPAPER.md`](./whitepapers/ORF_WHITEPAPER.md). The earlier markdown manuscript, [`whitepapers/orf-whitepaper-v1.1-errata-applied.md`](./whitepapers/orf-whitepaper-v1.1-errata-applied.md), is superseded by the PDF. The v1.0 PDF is in git history. Which text controls: [`whitepapers/README.md`](./whitepapers/README.md#which-text-controls). Stage 0. No gate is marked passed.
 
 ### Core Architectural Specifications
 

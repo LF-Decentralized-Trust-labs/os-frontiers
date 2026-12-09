@@ -3,7 +3,7 @@
 > **Validator:** USe Me (RESEARCH ENGINE)  
 > **Date:** 2026-09-24 PT  
 > **Inputs:** `claims/orf-claims-draft.md` (141), `sources/ORF_ERRATA.md` (controls over PDF), `sources/EVIDENCE_REGISTER.md`, `sources/VALIDATION.md`, `sources/orf-docs/*`, `sources/precedents/*`, `sources/tools/*`  
-> **Banner:** **Stage 0**. No Hard Gate marked passed. Errata controls over `orf-v1.1.pdf`.
+> **Banner:** **Stage 0**. No Hard Gate marked passed. The v1.1 PDFs are canonical; the errata was written against v1.0 and review against v1.1 is pending.
 
 ## Status legend
 
