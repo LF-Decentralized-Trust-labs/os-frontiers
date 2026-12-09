@@ -2,8 +2,8 @@
 
 > **Validator:** USe Me (RESEARCH ENGINE)  
 > **Date:** 2026-09-24 PT  
-> **Inputs:** `claims/orf-claims-draft.md` (141), `sources/ORF_ERRATA.md` (controlled over the PDF until 9 Dec 2026; now a status record), `sources/EVIDENCE_REGISTER.md`, `sources/VALIDATION.md`, `sources/orf-docs/*`, `sources/precedents/*`, `sources/tools/*`  
-> **Banner:** **Stage 0**. No Hard Gate marked passed. Since 9 Dec 2026 `orf-v1.1.pdf` controls; the errata it absorbed are recorded with status in `whitepapers/ORF_ERRATA.md`. Statuses below are as validated in October 2026 unless marked as a 9 Dec 2026 update.
+> **Inputs:** `claims/orf-claims-draft.md` (141), `sources/ORF_ERRATA.md` (controls over PDF), `sources/EVIDENCE_REGISTER.md`, `sources/VALIDATION.md`, `sources/orf-docs/*`, `sources/precedents/*`, `sources/tools/*`  
+> **Banner:** **Stage 0**. No Hard Gate marked passed. Errata controls over `orf-v1.1.pdf`.
 
 ## Status legend
 
@@ -29,8 +29,8 @@
 ## Hard flags for synthesis (do not soft-pedal)
 
 1. No ecosystem clears Gates 1–8 / PCR≥1.0 under ORF rules (`C-011`, `C-101`).
-2. Polkadot spend / POSM $300K bounty / Octant Epoch / Deep Funding dollars: **ERRATA unverified** (`C-027`–`C-030`, `C-111`). Protocol Guild (`C-026`, `C-110`) corrected per ORF_ERRATA (approved 9 Oct 2026): $7,231,668 / 6,202 donors / 190 members High, $80M+ Unverified. POSM ₳5,885,000 is High (on-chain) per ORF_ERRATA; see `C-029`. **9 Dec 2026 update:** the v1.1 PDF replaces the four unverified figures with sourced ones (Polkadot $75M–$81M 2025 spend per Parity, Anemoy $1.5M USDC later recalled per #1633; POSM ₳600K bug bounty budget fully spent, program closed 23 Jul 2026; Octant 2,580+ ETH (~$8M) over nine epochs; Deep Funding $250K pilot, $170K to repos). Protocol Guild members are now 172 (Q4 2026 audit, 23 Nov 2026).
-3. Tidelift: **acquired by Sonar** (announced 17 Dec 2024; closed, closing date not published). The earlier "definitive agreement, not acquired" flag is withdrawn (`C-025`, `C-112`; 9 Dec 2026).
+2. Polkadot spend / POSM $300K bounty / Octant Epoch / Deep Funding dollars: **ERRATA unverified** (`C-027`–`C-030`, `C-111`). Protocol Guild (`C-026`, `C-110`) corrected per ORF_ERRATA (approved 9 Oct 2026): $7,231,668 / 6,202 donors / 190 members High, $80M+ Unverified. POSM ₳5,885,000 is High (on-chain) per ORF_ERRATA; see `C-029`.
+3. Tidelift: **definitive agreement**, not acquired (`C-025`, `C-112`).
 4. ENS: **two closes** — do not stack KPK and EP 6.46 (`C-023`, `C-107`).
 5. Optimism: standard-chain vs OP Mainnet 100%; buyback is timed pilot; cite vote (`C-020`–`C-021`, `C-105`–`C-106`).
 6. Retro Funding / Gitcoin ≠ replenishment (`C-048`, `C-113`).
@@ -236,7 +236,7 @@
 - **Source:** `whitepapers/orf-v1.1.pdf · §2 Tidelift`
 - **Validation status:** CONFLICTS
 - **Evidence:** https://www.sonarsource.com/company/press-releases/sonar-to-acquire-tidelift/ ; sources/ORF_ERRATA.md Tidelift
-- **Notes:** ERRATA: say "definitive agreement to acquire," not "acquired," unless closing announced. Named customers SUPPORTS. **9 Dec 2026 update: SUPPORTS.** Sonar now presents Tidelift as part of Sonar (features in SonarQube Advanced Security), so "acquired" is correct; v1.1 says "acquired by Sonar, announced December 2024". See `docs/landscape/profiles/tidelift-sonar.md`.
+- **Notes:** ERRATA: say "definitive agreement to acquire," not "acquired," unless closing announced. Named customers SUPPORTS.
 
 ## C-026
 
@@ -932,7 +932,7 @@
 - **Source:** `whitepapers/ORF_ERRATA.md · Tidelift`
 - **Validation status:** SUPPORTS
 - **Evidence:** ORF_ERRATA.md Tidelift; Sonar PR
-- **Notes:** Wording correction authoritative. **9 Dec 2026 update: withdrawn.** The acquisition closed (see C-025); the errata entry is corrected.
+- **Notes:** Wording correction authoritative.
 
 ## C-113
 
@@ -1180,7 +1180,7 @@
 |---|---|---|
 | C-020–C-022, C-103–C-106 (Optimism) | PARTIAL / CONFLICTS / ERRATA SUPPORTS | URLs **200**; Year 3 / buyback / OP Mainnet carve-out guidance **unchanged** |
 | C-023–C-024, C-107 (ENS) | PARTIAL / SUPPORTS | KPK + EP 6.46 **200**; **do not stack** closes — unchanged |
-| C-025, C-112 (Tidelift) | CONFLICTS / ERRATA SUPPORTS | Sonar “to acquire” PR **200**; as of 9 Dec 2026 treated as **acquired** (closed; date not published), see C-025 |
+| C-025, C-112 (Tidelift) | CONFLICTS / ERRATA SUPPORTS | Sonar “to acquire” PR **200**; still **definitive agreement**, not acquired |
 | C-026, C-110 (Protocol Guild) | ERRATA / SUPPORTS | Per ORF_ERRATA (approved 9 Oct 2026): **$7,231,668 / 6,202 unique donors High**; **190 members (5 Aug 2026, Q3 2026 audit) High**; **$80M+ still Unverified** |
 | C-027–C-029 (Polkadot / POSM / Octant) | ERRATA | Wikis/explainers/announcement **200**; spend/budget/epoch magnitudes **still Unverified** |
 | C-030, C-113–C-114 (rails / Gitcoin) | PARTIAL / SUPPORTS | Live; taxonomy (≠ replenishment) unchanged |

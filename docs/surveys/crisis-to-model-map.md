@@ -8,29 +8,7 @@
 > **Canon.** The dOSPO v1.0, OMF v1.0 and ORF v1.0 whitepapers, with `whitepapers/ORF_ERRATA.md` controlling over `orf-v1.1.pdf`. Source: repo `LF-Decentralized-Trust-labs/os-frontiers` @ `9a82a9c` (8 Oct 2026 07:42 PT; no newer commit on main at 9 Oct). **This note proposes no change to the model.** Where a need has no written mechanism, it is recorded as a gap; the four Extensions in §2.7 are labelled examples of what could fill those gaps, not spec changes. Programs are named only as **labelled examples** of things that already fit a written mechanism. Gaps are places where those written mechanisms need such programs.
 >
 > **References.**
-> - Section refs use the PDF page numbers of the whitepapers as they stood on 9 Oct 2026 (the v1.0 PDFs, since replaced). **9 Dec 2026:** the v1.1 PDFs now in `whitepapers/` are canonical and paginate differently. Section numbers still hold. Use this table to find a cited section in v1.1 (PDF pages):
->
->   | Paper | Section cited here | v1.0 page cited | v1.1 page |
->   |---|---|---|---|
->   | ORF | §2 Routing Mirage | p14 | p17 |
->   | ORF | §8 Five Revenue Families (Family B p24, Family D p25) | p23–25 | p30–33 (B p31, D p32) |
->   | ORF | §9 Neutral legal entity / separated roles | p26 | p35–36 |
->   | ORF | §10 Service Capacity Test | p28 | p37 |
->   | ORF | §12 Eight Hard Gates | p31 | p40–41 |
->   | ORF | §18 Failure Modes ("Liability Without Capacity") | p42 | p54 |
->   | OMF | §8 Program Architecture | p23 | p22 |
->   | OMF | §9 Maintainer Sustainment Mechanisms | p24 | p23 |
->   | OMF | §10 Contributor Pathways | p26–27 | p24–25 |
->   | OMF | §12 Funding Architecture (Instr. 1 p31, Instr. 2 p32, Instr. 3 p33) | p31–34 | p28–33 (Instr. 2 p30, Instr. 3 p31) |
->   | OMF | §14 Portfolio Stewardship | p37–38 | p35–37 |
->   | OMF | §16 Measuring Ecosystem Health | p42 | p40–41 |
->   | OMF | Appendix A | p47 | p46–49 |
->   | OMF | Appendix C | p55–56 | p54–56 |
->   | OMF | Appendix E | p61 | p60–62 |
->   | dOSPO | §5 Governance Architecture | p16 | p16–18 |
->   | dOSPO | §6 Security Coordination | p19–20 | p19 |
->   | dOSPO | §7 Funding and Cost Models (minimum cost) | p20–21 | p20–21 (p21) |
->   | dOSPO | §9 Risks, Anti-Patterns, When Not to Use | p24 | p24 | Repo companion documents (e.g. `omf/PROGRAM_PORTFOLIO.md`) are cited by path and are not the whitepaper.
+> - Section refs use PDF page numbers of `dospo-whitepaper-v1.1.pdf`, `open-maintenance-framework-omf-v1.1.pdf` and `orf-v1.1.pdf`. Repo companion documents (e.g. `omf/PROGRAM_PORTFOLIO.md`) are cited by path and are not the whitepaper.
 > - Evidence IDs (S01–S30, and Tidelift blocks T1–T11) point to `surveys/oss-survey-inventory.md`.
 >
 > **Spine.** The needs follow the order and question structure of the Tidelift reports:
@@ -41,8 +19,8 @@
 > Other surveys appear only to corroborate or to flag a conflict.
 >
 > **Policy.**
-> - Retro Funding, Gitcoin, Drips and Superfluid are not replenishment, and neither is issuance (ORF §2 p14 "Routing Mirage"; §18 p42; v1.1 p17, p54).
-> - Tidelift: Sonar announced a **definitive agreement** to acquire it. No closing announcement was found on 9 Oct 2026. **Update 9 Dec 2026:** the deal closed (Sonar presents Tidelift as part of Sonar; closing date not published). See `docs/landscape/profiles/tidelift-sonar.md`.
+> - Retro Funding, Gitcoin, Drips and Superfluid are not replenishment, and neither is issuance (ORF §2 p14 "Routing Mirage"; §18 p42).
+> - Tidelift: Sonar announced a **definitive agreement** to acquire it. No closing announcement was found on 9 Oct 2026.
 
 ---
 
@@ -425,13 +403,13 @@ Project types used throughout:
 - **STA:** both figures come from the same spring-2024 survey of 536 maintainers. 33% unpaid wanting pay + ~30% underpaid (~63%, derived) is used. The evaluation report's 77% (S15) is **Unverified and not used**; n=6 is the number of fellows evaluated.
 - **Solo maintainers:** 44% (S02 p26) vs 31% (S14). Different samples and questions; a range is reported.
 - **S07 vs S10:** different constructs; no ratio should be computed.
-- **Protocol Guild membership:** not a conflict. It was 196 as of 22 May 2026 and 190 as of 5 Aug 2026 (Q3 audit); use 190. ">$80M commitments" is **Unverified**. *(Update 9 Dec 2026: the Q4 2026 audit, 23 Nov 2026, records 172.)*
+- **Protocol Guild membership:** not a conflict. It was 196 as of 22 May 2026 and 190 as of 5 Aug 2026 (Q3 audit); use 190. ">$80M commitments" is **Unverified**.
 - **Unverified:**
   - thanks.dev aggregate totals;
   - Eghbal *Working in Public* (not opened);
   - AIxponential "44% … burnout", "8.8 h/week";
 - **Context only:** JetBrains 2023 "73% of developers have experienced burnout" is confirmed at source, but it covers all developers (26,348 respondents), not maintainers. It is not used as maintainer evidence.
-- **Tidelift corporate status:** definitive agreement only; closing not confirmed. *(Superseded 9 Dec 2026: acquired, closing date not published.)*
+- **Tidelift corporate status:** definitive agreement only; closing not confirmed.
 
 ## 6. Reference corrections applied in this pass (see `surveys/section-2.7-ref-check.md`, Table B)
 
