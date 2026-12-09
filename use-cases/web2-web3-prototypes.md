@@ -3,7 +3,7 @@
 > Structured catalog of environments that could prototype **dOSPO**, **OMF**, and/or **ORF**.  
 > Prefer primary or official URLs. Quotes and metrics only where cited; otherwise mark UNKNOWN.  
 > Drafted 2026-09-24 PT · Deepened dossiers by USe Me (RESEARCH ENGINE) same day.
-> **Stage 0.** Errata controls over ORF PDF. Dated source packets below for priority environments.  
+> **Stage 0.** ORF v1.1 PDF controls (errata absorbed 9 Dec 2026; see `whitepapers/ORF_ERRATA.md`). Dated source packets below for priority environments.  
 > Pillar codes: **dOSPO** = governance; **OMF** = maintenance deployment; **ORF** = replenishment.
 
 ---

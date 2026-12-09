@@ -1,8 +1,8 @@
-# OMF v1.0 citation errata
+# OMF citation errata (v1.0 entries, v1.1 status)
 
-This file is a citation layer for [`open-maintenance-framework-omf-v1.1.pdf`](./open-maintenance-framework-omf-v1.1.pdf) (68 pp., dated December 4, 2026). The errata entries below were written against the v1.0 PDF (70 pp., 7 March 2026), which is in git history. This file is not a second paper. Where this file differs from that PDF, this file controls, until the author pastes these sentences into a new PDF.
+These entries were written against the OMF v1.0 PDF (70 pp., 7 March 2026), which is in git history. As of 9 December 2026 the v1.1 PDF, [`open-maintenance-framework-omf-v1.1.pdf`](./open-maintenance-framework-omf-v1.1.pdf) (69 pp.), carries all of them. The v1.1 PDF is the paper. This file is the record of what was corrected and why. It no longer controls over the PDF.
 
-The sentences below are the author's paste-ready repairs. This commit does not retypeset the PDF. Page numbers are PDF pages; on the pages affected the printed page number is the same.
+Page numbers in the headings below are v1.0 PDF pages; the v1.1 page is given in each status line.
 
 ## Tidelift maintainer figures — "59% considered quitting" and "60% work unpaid" (approved 9 October 2026)
 
@@ -31,6 +31,8 @@ with:
 
 The Ingress NGINX / Caceres sentence was not checked in this pass and is left unchanged.
 
+**Status: Applied in v1.1** (PDF p8): "60% of maintainers have quit or considered quitting (22% quit, 38% considered); 60% describe themselves as unpaid hobbyists." The 2023/2021 trend clause and the page pins were not added.
+
 ### Evidence Summary table, Tidelift row (PDF p45)
 
 The table of contents lists the Evidence Summary at p46, but this row prints on p45. Replace:
@@ -40,6 +42,8 @@ The table of contents lists the Evidence Summary at p46, but this row prints on 
 with:
 
 > 60% self-described unpaid hobbyist maintainers; 60% quit or considered quitting (59% in 2021) | Tidelift State of the Open Source Maintainer Report (2024), pp. 4–5, 40 | High (self-selected sample)
+
+**Status: Applied in v1.1** (PDF p43; the source cell keeps the short report title). The table of contents was regenerated on 9 December 2026 and now lists the Evidence Summary on the page it prints on.
 
 ### §12, Instrument 2 (PDF p32)
 
@@ -51,11 +55,15 @@ with:
 
 > … and 60% of maintainers describe themselves as unpaid hobbyists (47% report no maintainer income at all).
 
+**Status: Applied in v1.1** (PDF p30).
+
 Source: Tidelift 2024, PDF pp. 4–5 and 13 (quotes above). "Entirely unpaid" fits the 47% multi-select answer better than the 60% self-description. Cite the Tidelift 2024 PDF, not the redirecting tidelift.com page. Do not cite STA's 77% (Unverified).
 
 Confidence: High. Both figures were read directly from the publisher's PDFs on 9 October 2026. Tidelift samples are self-selected. Page-by-page verification: [`docs/surveys/researchy-section2-pagecheck.md`](../research-log/researchy-section2-pagecheck.md) and [`docs/surveys/data/tidelift-page-index.md`](../docs/surveys/data/tidelift-page-index.md).
 
 ## Bibliography lines to add
+
+**Status: Applied in v1.1.**
 
 The existing line "Tidelift (2024). State of the open source maintainer report." already cites the kc-usercontent PDF URL above, which is live and byte-identical to the file checked (SHA-256 prefix `f40e80b70403ec13`). No change is needed there. Because the corrected sentences keep the 2021 figure, add:
 

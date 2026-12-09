@@ -10,4 +10,4 @@ This markdown is not a second paper. It does not restate figures.
 
 Specifications under `dospo/` are Stage 0. No gate is marked passed.
 
-Series position is [whitepapers/README.md](./README.md#series-position). The canonical ORF text is the v1.1 manuscript, [`orf-whitepaper-v1.1-errata-applied.md`](./orf-whitepaper-v1.1-errata-applied.md). Where it differs from [`orf-v1.1.pdf`](./orf-v1.1.pdf), the manuscript controls.
+Series position is [whitepapers/README.md](./README.md#series-position). The canonical ORF text is the v1.1 PDF, [`orf-v1.1.pdf`](./orf-v1.1.pdf). The working manuscript [`orf-whitepaper-v1.1-errata-applied.md`](./orf-whitepaper-v1.1-errata-applied.md) is kept for history; where it differs from the PDF, the PDF controls.

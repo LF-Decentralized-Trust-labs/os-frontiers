@@ -7,7 +7,7 @@
 > **Date:** 18 August 2026 (v1.0) · **Errata incorporated:** 1 October 2026 PT; Protocol Guild and Cardano POSM errata 9 October 2026 PT  
 > **Organization:** Open Source Frontiers Lab, LF Decentralized Trust  
 > **Series:** Third installment alongside dOSPO (who decides) and OMF (how resources go out). Each framework usable independently.  
-> **Controlling citation rule:** Where this manuscript differs from `orf-v1.1.pdf`, **this text controls**. Source errata: `whitepapers/ORF_ERRATA.md` / `sources/ORF_ERRATA.md`.  
+> **Controlling citation rule (changed 9 December 2026):** `orf-v1.1.pdf` is the paper and **controls** where this manuscript differs. This manuscript is the earlier working text (v1.0 plus errata), kept for history and the CI PDF build. Errata status: `whitepapers/ORF_ERRATA.md`.  
 > **Honesty banner:** No Hard Gate is marked passed. Specifications under `orf/` remain Stage 0. Do not invent expert quotes or unaudited cash totals.
 
 ### Contributors (v1.0)
@@ -120,7 +120,7 @@ Sources: https://gitcoin.co/program · Optimism Year 3 forum post (below). Site 
 |------------|---------------|------------------------------|-------|
 | Optimism Superchain | Greater of 2.5% Chain Revenue or 15% Net Onchain Profit (standard chains); OP Mainnet 100% | Year 3 narrative + buyback vote (see below) | Partial |
 | ENS DAO / Endowment | Canonical `.eth` fees + governed endowment | Two dated closes (KPK; EP 6.46) — do not stack | Closest |
-| Tidelift | Enterprise assurance subscriptions | Named customers; Sonar **definitive agreement** to acquire | Partial |
+| Tidelift | Enterprise assurance subscriptions | Named customers; acquired by Sonar (announced Dec 2024) | Partial |
 | Protocol Guild | Voluntary ~1% pledges, vesting, revocable | 2025: **$7,231,668** donated (valued at time of donation) from **6,202** unique donors; **190** funded members (5 Aug 2026) | Partial |
 | Polkadot / PCF | Fees, slashes, issuance; Cayman executor | Legal design sourced; 2025 spend magnitudes Unverified | Partial |
 | Octant (Golem) | Staking yield → public goods | 100k ETH stake announcement sourced; epoch totals Unverified | No |
@@ -149,7 +149,7 @@ Among reviewed precedents, ENS is the closest approximation of a working closed 
 
 ### Tidelift — The Enterprise Demand Proof
 
-Tidelift — **under a definitive agreement announced by Sonar to acquire Tidelift**, pending any later closing announcement — supplies the strongest reviewed evidence that enterprises will pay recurring subscription revenue for assurance around open infrastructure, and that such revenue can flow upstream to maintainers via SBOM-based allocation. Named customers on that release include Cisco, Fannie Mae, and the U.S. Air Force. As a template for Web3 ecosystems, the operational bar is high: professional sales, support, and legal capacity that most ecosystems lack, and that ORF’s Neutral Legal Entity design is intended to supply.  
+Tidelift — **acquired by Sonar** (announced December 2024; now part of SonarQube Advanced Security) — supplies the strongest reviewed evidence that enterprises will pay recurring subscription revenue for assurance around open infrastructure, and that such revenue can flow upstream to maintainers via SBOM-based allocation. Named customers on that release include Cisco, Fannie Mae, and the U.S. Air Force. As a template for Web3 ecosystems, the operational bar is high: professional sales, support, and legal capacity that most ecosystems lack, and that ORF’s Neutral Legal Entity design is intended to supply.  
 — https://www.sonarsource.com/company/press-releases/sonar-to-acquire-tidelift/
 
 ### Protocol Guild — The Voluntary Pledge Commons
@@ -238,7 +238,7 @@ The evidence from production systems supports each **segment** of the loop. What
 | Cumulative Superchain 17,756 ETH; Base 6,210; OP Mainnet 11,170; 26.4M OP Retro / 437 grantees; residual not itemized; 5,868 ETH prior-12-mo in buyback proposal | Year 3 forum 24 Jun 2025; buybacks blog 8 Jan 2026 | Medium (Foundation narrative; Gate 2) |
 | ENS: dated KPK vs EP 6.46 closes; ~20% opex from endowment | KPK review 21 Jan 2026; EP 6.46 | Medium — do not stack AUM cells |
 | Protocol Guild: $7,231,668 (time of donation) from 6,202 unique donors in 2025; 190 members (5 Aug 2026, −6 from 196) | Annual Report 2025 (29 Jan 2026); Q3 2026 audit (26 Aug 2026); captures in `docs/chains/data/` | High (PG errata, 9 Oct 2026); ">$80M commitments" Unverified |
-| Tidelift: definitive agreement to acquire; named customers | Sonar press release | Sourced for agreement + names |
+| Tidelift: acquired by Sonar; named customers | Sonar press release; Sonar product pages | Sourced for deal + names |
 | Polkadot PCF legal design | wiki.polkadot.com/general/pcf/ | Sourced design; spend Unverified |
 | POSM program shape; ₳5,885,000 2025 treasury withdrawal (enacted epoch 576, 12 Aug 2025); ₳4,601,000 2026–27 request not on-chain | Intersect explainer; Cardanoscan / Koios governance action `8ad3d454…833e#11` | Programs sourced; withdrawal High (on-chain); $300K bounty utilization Unverified |
 | Octant 100k ETH announcement | Golem 8 Aug 2023 | Sourced announcement; epochs Unverified |
@@ -260,7 +260,7 @@ The evidence from production systems supports each **segment** of the loop. What
 - Protocol Guild. Q2 2026 Quarterly Audit. https://www.protocolguild.org/blog/20260604-Q2-quarterly-audit  
 - Protocol Guild (2026). Annual Report 2025. 29 January 2026. https://www.protocolguild.org/blog/20260129-annual-report-2025  
 - Protocol Guild (2026). Q3 2026 Membership Audit. 26 August 2026. https://www.protocolguild.org/blog/20260826-q3-quarterly-audit  
-- Sonar. Sonar to acquire Tidelift (definitive agreement announcement). https://www.sonarsource.com/company/press-releases/sonar-to-acquire-tidelift/  
+- Sonar (2024). Sonar to acquire Tidelift (announcement, 17 December 2024; the deal has since closed). https://www.sonarsource.com/company/press-releases/sonar-to-acquire-tidelift/  
 - Polkadot Wiki. Polkadot Community Foundation. https://wiki.polkadot.com/general/pcf/  
 - Intersect. The Paid Open Source Model. https://www.intersectmbo.org/news/the-paid-open-source-model  
 - Golem Foundation (2023). Announcing Octant. 8 August 2023. https://golem.foundation/2023/08/08/announcing-octant.html  

@@ -420,7 +420,7 @@ Method: map environments to pillar fit and gaps (`use-cases/web2-web3-prototypes
 | Cardano POSM | OMF retainers strong; ORF weak / mixed A.4 | Issuance≠replenishment; budget figures often Unverified | High OMF transfer; not ORF proof |
 | LF / CNCF | ORF Family C live (Web2) | No published eight-gate claim; seconded labor common | Qualitative SUPPORTS for C.1–C.3 class |
 | Protocol Guild | ORF Family D mechanism | Voluntary money; weak base for guaranteed liabilities. ">$80M commitments" stays Unverified | **High** per `ORF_ERRATA.md` (PG errata, approved 9 Oct 2026): 2025 donations $7,231,668 valued at time of donation, 6,202 unique donors (Annual Report 2025, 29 Jan 2026); membership 190 as of 5 Aug 2026, net decrease of 6 from 196 (Q3 2026 audit, 26 Aug 2026). Captures in `chains/data/` (supersedes `C-110` downgrade) |
-| Tidelift / Sonar | ORF Family B assurance | Wording: **definitive agreement**, not acquired | `C-112` |
+| Tidelift / Sonar | ORF Family B assurance | Wording: **acquired by Sonar** (announced Dec 2024; updated 9 Dec 2026, was "definitive agreement") | `C-025` |
 | GitHub Sponsors / Open Collective | Voluntary / fiscal host | Concentration; not Neutral Entity + SCT stack | Qualitative |
 | Drips / Superfluid / Deep Funding | Rails / engines | **Not revenue** | RAIL-ONLY / RESEARCH |
 | Sovereign Tech Fund | Public maintenance investment | Not earned portfolio; ratios unmapped | Fieldwork gap |

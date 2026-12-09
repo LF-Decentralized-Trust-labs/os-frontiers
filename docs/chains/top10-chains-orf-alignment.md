@@ -12,7 +12,7 @@
 
 > **Status:** OSFL research note. **Stage 0.** No ORF Hard Gate is marked passed for any ecosystem below, and none is passed for ORF itself.
 > **Prepared:** 9 Oct 2026, ~03:50–04:30 PT. Executor research pass. **Not pushed to GitHub.**
-> **Framework sources (repo `LF-Decentralized-Trust-labs/os-frontiers` @ `9a82a9c`, 8 Oct 2026 07:42 PT):** `whitepapers/ORF_ERRATA.md` (controls over `orf-v1.1.pdf`), `whitepapers/orf-whitepaper-v1.1-errata-applied.md`, `orf/START_HERE.md`, `orf/5_QUESTION_ASSESSMENT.md`, `orf/GOVERNANCE_RULES.md`, `orf/FORK_RESISTANCE_ANALYSIS.md`. (`whitepapers/ORF_WHITEPAPER.md` is an 11-line pointer file only.)
+> **Framework sources (repo `LF-Decentralized-Trust-labs/os-frontiers` @ `9a82a9c`, 8 Oct 2026 07:42 PT):** `whitepapers/ORF_ERRATA.md` (controlled over the PDF at the time; since 9 Dec 2026 `orf-v1.1.pdf` controls), `whitepapers/orf-whitepaper-v1.1-errata-applied.md`, `orf/START_HERE.md`, `orf/5_QUESTION_ASSESSMENT.md`, `orf/GOVERNANCE_RULES.md`, `orf/FORK_RESISTANCE_ANALYSIS.md`. (`whitepapers/ORF_WHITEPAPER.md` is an 11-line pointer file only.)
 > **Rules for figures:** Every dollar figure carries a source and date. If I could not open a primary page for a dollar figure, it is marked **Unverified**. Anything unknown is marked **unknown**. Token amounts converted to USD by me are marked *derived* and use the 9 Oct 2026 CoinGecko price.
 
 ---
