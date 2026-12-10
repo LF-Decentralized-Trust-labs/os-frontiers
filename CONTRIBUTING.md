@@ -32,7 +32,7 @@ LF-Decentralized-Trust-labs/os-frontiers/
 ├── tools/                  # Tooling and protocol integrations (not precedents)
 ├── outreach/               # Adoption one-pager and governance proposal template
 ├── docs/                   # Guides, evidence, precedents, chains, and surveys
-├── whitepapers/            # Series index, errata, v1.1 manuscript, and the v1.0 PDFs
+├── whitepapers/            # Series index, errata, v1.1 manuscript, and the v1.1 PDFs
 ├── claims/                 # Claim-validation notes
 ├── research-log/           # Working audit trail (not the specification)
 ├── reviews/                # Independent review records (none filed)

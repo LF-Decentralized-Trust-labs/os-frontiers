@@ -24,7 +24,7 @@
 **Current (stale):**
 ```
 - **Claim:** Protocol Guild: $7.2M from 6,202 donors (2025); 196 members as of Q2 2026; $80M+ committed.
-- **Source:** `whitepapers/orf-v1.0.pdf · §2 Protocol Guild`
+- **Source:** `whitepapers/orf-v1.1.pdf · §2 Protocol Guild`
 - **Validation status:** ERRATA
 - **Evidence:** sources/ORF_ERRATA.md · Protocol Guild; https://www.protocolguild.org/blog/20260604-Q2-quarterly-audit
 - **Notes:** 196 members (22 May 2026) recoverable. Dollar totals $7.2M / 6,202 donors / $80M+ NOT recoverable from rendered primary page — mark unverified.
@@ -32,7 +32,7 @@
 **Proposed:**
 ```
 - **Claim:** Protocol Guild: $7.2M from 6,202 donors (2025); 196 members as of Q2 2026; $80M+ committed.
-- **Source:** `whitepapers/orf-v1.0.pdf · §2 Protocol Guild`
+- **Source:** `whitepapers/orf-v1.1.pdf · §2 Protocol Guild`
 - **Validation status:** ERRATA
 - **Evidence:** whitepapers/ORF_ERRATA.md · "Protocol Guild — corrected scale (approved 9 October 2026)"; https://www.protocolguild.org/blog/20260129-annual-report-2025 (capture docs/chains/data/pg-20260129-annual-report-2025-2026-10-09.html, 2026-10-09); https://www.protocolguild.org/blog/20260826-q3-quarterly-audit (capture docs/chains/data/pg-20260826-q3-quarterly-audit-2026-10-09.html, 2026-10-09)
 - **Notes:** Corrected per errata (High): total 2025 donations $7,231,668, valued at time of donation, from 6,202 unique donors (Annual Report 2025, 29 Jan 2026). Membership: 190 funded members as of 5 Aug 2026, a net decrease of 6 from 196 (Q3 2026 audit, 26 Aug 2026). The 196 figure (22 May 2026) is superseded, not wrong for its date. "$80M+ committed" stays UNVERIFIED.

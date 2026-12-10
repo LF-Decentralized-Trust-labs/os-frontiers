@@ -1,11 +1,11 @@
 # Closing the Loop: Governance, Maintenance Deployment, and Replenishment for Open Infrastructure
 
 > **OSFL Release-1 Research Draft** · Open Source Frontiers Lab (LF Decentralized Trust labs · `os-frontiers`)  
-> **Series:** dOSPO (governance) · OMF (maintenance deployment) · ORF (replenishment) — ORF dated 18 Aug 2026 completes the trilogy; each pillar usable alone.  
+> **Series:** dOSPO (governance) · OMF (maintenance deployment) · ORF (replenishment) — ORF v1.1 (December 4, 2026) completes the trilogy; each pillar usable alone.  
 > **Author:** Christian Taylor · Open Source Frontiers Lab synthesis pack  
 > **Affiliation:** Open Source Cowboy Consulting is the lead author's consulting affiliation and a credit only. This draft is an Open Source Frontiers Lab synthesis at LF Decentralized Trust.  
 > **Date:** 2026-09-24 America/Los_Angeles · **Revised:** 2026-10-09 PT (Tidelift needs map folded in as §2; later sections renumbered). Pre-revision copy: `synthesis/archive/release1-research.pre-needs-foldin-2026-10-09.md`  
-> **Status:** **Stage 0** research candidate. No Hard Gate marked passed. Where `ORF_ERRATA.md` differs from `orf-v1.0.pdf`, **errata controls**.  
+> **Status:** **Stage 0** research candidate. No Hard Gate marked passed. The v1.1 PDFs are canonical. `ORF_ERRATA.md` was written against v1.0; review against v1.1 pending.  
 > **Evidence pack:** `claims/orf-claims-validated.md` (141; SUPPORTS 99 · PARTIAL 35 · ERRATA 5 · CONFLICTS 2; Researchy delta: 0 flips); `use-cases/web2-web3-prototypes.md`; `use-cases/web2-web3-prototypes-expansion.md` (N1–N12); `use-cases/researchy-validation.md`; `claims/implementation-validation.md`; `synthesis/gaps.md`; `surveys/oss-survey-inventory.md` (S01–S30); `surveys/crisis-to-model-map.md`; `surveys/release1-section-2-survey-crisis-map.md`; `surveys/release1-section-2.7-closing-the-gaps.md`  
 > **Integrity rule:** No fabricated citations, expert quotes, or unaudited cash totals.
 
@@ -362,7 +362,7 @@ dOSPO §9 (p. 24) states that a dOSPO "is inappropriate when the ecosystem is sm
 These would be candidate evidence for a Stage 1 review. They are not a substitute for that review, and none of them bears on any ORF Hard Gate.
 
 *Sources.*
-- *Whitepapers (specification):* the dOSPO v1.0, OMF v1.0 and ORF v1.0 PDFs as published in the repo, with `ORF_ERRATA.md` controlling. Citations give section and PDF page.
+- *Whitepapers (specification):* the dOSPO v1.0, OMF v1.0 and ORF v1.0 PDFs as published in the repo when this draft was written. The v1.1 PDFs (December 4, 2026) are now canonical, and `ORF_ERRATA.md` was written against v1.0 (review against v1.1 pending). Citations give section and PDF page.
 - *Repo companion files (not whitepaper text):* `omf/STEWARDSHIP.md`, `omf/DEPENDENCY_AUDIT_TEMPLATE.md`, `omf/QUARTERLY_REPORT_TEMPLATE.md`, `dospo/TRANSPARENCY_REPORT_TEMPLATE.md`.
 - *Survey evidence:* `surveys/oss-survey-inventory.md` (S01–S30). Tidelift 2024 [S01] is cited first; the others only support it. Tidelift's corporate status is subject to a definitive agreement announced by Sonar.
 
@@ -589,15 +589,15 @@ See `synthesis/gaps.md`: expert interviews not done; no independent eight-gate a
 
 For universities, the claim matrix, the errata layer and the Tidelift-ordered needs map are teachable methods. For foundations, the honesty spine and gate set are treasury red-team tools. Adjacent practitioners (enterprise buyers, maintainer programs, advisors) can adopt MV-ORF pilots without asserting Hard Gates that no reviewed ecosystem has cleared.
 
-**Stage 0. No Hard Gate passed. Errata controls.**
+**Stage 0. No Hard Gate passed. The v1.1 PDFs are canonical.**
 
 ---
 
 ## Bibliography (primary pointers)
 
-**Specification (controls)**
-- `whitepapers/orf-v1.0.pdf` + controlling `whitepapers/ORF_ERRATA.md` / `sources/ORF_ERRATA.md`  
-- dOSPO & OMF whitepapers (`whitepapers/dospo-whitepaper-v1.0.pdf`, `whitepapers/open-maintenance-framework-omf-v1.0.pdf`; text extracts `sources/dospo-whitepaper.txt`, `sources/omf-whitepaper.txt`). Citations give section and PDF page.  
+**Specification (v1.1 PDFs canonical)**
+- `whitepapers/orf-v1.1.pdf` (canonical); `whitepapers/ORF_ERRATA.md` / `sources/ORF_ERRATA.md` (written against v1.0; review against v1.1 pending)  
+- dOSPO & OMF whitepapers (`whitepapers/dospo-whitepaper-v1.1.pdf`, `whitepapers/open-maintenance-framework-omf-v1.1.pdf`; text extracts `sources/dospo-whitepaper.txt`, `sources/omf-whitepaper.txt`). Citations give section and PDF page.  
 - `orf/INSTRUMENT_CATALOG.md`, `orf/GOVERNANCE_RULES.md`, `VALIDATION.md`, `docs/EVIDENCE_REGISTER.md`  
 - Repo companion files (not whitepaper text): `omf/STEWARDSHIP.md`, `omf/DEPENDENCY_AUDIT_TEMPLATE.md`, `omf/QUARTERLY_REPORT_TEMPLATE.md`, `dospo/TRANSPARENCY_REPORT_TEMPLATE.md`
 

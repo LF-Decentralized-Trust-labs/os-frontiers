@@ -74,7 +74,7 @@
 
 ## 3. How POSM maps onto the ORF closed loop
 
-| POSM | ORF six-stage loop (`orf-v1.0.pdf` §6; Fig. 2) | Overlap / difference |
+| POSM | ORF six-stage loop (`orf-v1.1.pdf` §6; Fig. 2) | Overlap / difference |
 |---|---|---|
 | P1 Funding In (Treasury, Revenue Models) | S3 Governed Treasury → S4/S5 | **Overlap:** both draw maintenance money from a governance-controlled treasury. In POSM that's a Cardano treasury withdrawal approved by DReps and the Constitutional Committee. **Difference:** "Revenue Models" is an unspecified input in POSM. ORF splits it into five families (A–E) with net-contribution accounting. |
 | P2 Steward Governance & Programs | dOSPO (who decides) + **OMF S5** (deployment) | **Strong overlap.** OSC ≈ dOSPO mandate holder (the repo already says so in `CARDANO_POSM.md`). Maintainer Retainer and Code for Us ≈ OMF Programs 1 and 2. POSM puts its programs on an SDLC lifecycle. ORF/OMF put them on a project-maturity lifecycle. |

@@ -1,6 +1,8 @@
 # OMF v1.0 citation errata
 
-This file is a citation layer for [`open-maintenance-framework-omf-v1.0.pdf`](./open-maintenance-framework-omf-v1.0.pdf) (70 pp., dated 7 March 2026). It is not a second paper. Where this file differs from that PDF, this file controls, until the author pastes these sentences into a new PDF.
+> Written against v1.0; review against v1.1 pending.
+
+This file is a citation layer for [`open-maintenance-framework-omf-v1.1.pdf`](./open-maintenance-framework-omf-v1.1.pdf) (68 pp., dated December 4, 2026). The errata entries below were written against the v1.0 PDF (70 pp., 7 March 2026), which is in git history. This file is not a second paper. Where this file differs from that PDF, this file controls, until the author pastes these sentences into a new PDF.
 
 The sentences below are the author's paste-ready repairs. This commit does not retypeset the PDF. Page numbers are PDF pages; on the pages affected the printed page number is the same.
 
